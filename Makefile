@@ -1,6 +1,5 @@
 CXX = clang++
-CXXFLAGS = -g -std=c++20 \
-		   -I/opt/homebrew/include
+CXXFLAGS = -g -std=c++20
 
 SRC_DIR = src
 BUILD_DIR = build
